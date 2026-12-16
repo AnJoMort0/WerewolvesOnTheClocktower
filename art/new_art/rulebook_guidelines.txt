@@ -1,1 +1,5 @@
 apothecary after v20
+
+mayor after v14
+
+teacher after v16
