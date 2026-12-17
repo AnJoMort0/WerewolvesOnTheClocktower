@@ -3,3 +3,8 @@ apothecary after v20
 mayor after v14
 
 teacher after v16
+
+librarian after v25
+
+sort advanced order
+-> a01, a07 (info villagers), a03, a04, a05 (villager copiers), a02 (copier, flex), a06 (evil being), cannibal, as01b (solo)
