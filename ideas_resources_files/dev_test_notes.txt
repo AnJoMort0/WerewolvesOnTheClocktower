@@ -1,0 +1,83 @@
+-- Room Display --
+Room display is connected to room, therefor does not reset alongside the DM screen. This is fine but could be forgotten in many situations.
+
+Room display should have the option to show all roles after the game has ended.
+
+Stopwatch should not show up on player screen and display screen after game has ended.
+
+-- Game Log --
+"Character action" for inspection and information should use brand new "Inspect" eye icon
+
+Pointed hand action icon has also been created if need be for the log
+
+"Travller Joined" should use new "Flexible" class hat icon
+
+When Thief chooses to become evil being the action states "Icon + Evil Being" with the subtitle "Evil Witch"
+
+-- Vilage Chronicles --
+Public events (Execution, deaths at the end of the night) should automatically be published to Village Chronicles
+. Traveller's arrival is already automatically published
+
+Village Chronicles state Paranoid's victim as having "Died overnight" and not "Died during Tribunal"
+
+-- Role Assignment --
+Preferred role seems to make no effect
+. Reroll should take preferred roles into consideration
+
+Advanced characters pushing
+
+-- Card Interactions --
+Group Hunt
+. When the hunt poisonned, all werewolves should have damaged but not bloodied clothes
+. When the hunt is poisonned, the target's clothes should not be damaged nor bloodied
+
+Manual Execution does not instantly perma-kill
+
+-- Player circle UI --
+Clothes are missing from pop-over status effect selection
+
+-- Script UI --
+Power checkboxes need to be overhauled (Blue, red, position, confusion)
+
+Poisonned lines don't get crossed out once checked
+
+Group Hunt
+. In parantheses despite Werewolves waking up
+. {Werewolves}
+
+
+-- Themes --
+Night theme nice idea, colours clash with main theme
+
+Day theme odd colour choice, weird looking sun on display screen, colours clash with main theme
+
+Tribunal theme odd colour choice, weird looking sun on display screen, colours clash with main theme
+
+-- Player Screen --
+"Hold to show role" should be above village chronicles for easy access
+. Time can be reduced to 0.5 seconds
+
+Player modal screen top left icon can be removed (useless clutter)
+
+Modal during nighttime should override "Hide role" but go back to "Hide role" screen once it is done
+
+Modal undo seemingly working
+DM-player screen simulation does not disconnect player (this is a good thing)
+
+Script opened modals should have a minimise button on GM screen (used to)
+
+Group Hunt DM screen "Kill Manually" instead of "Confirm" to avoid confusion with "Deny/Accept"
+
+Washerwoman Modal
+. Clean Clothes icon for Washerwoman 0 is missing
+. Should just be Icon + Number not Icon + Number. + text
+
+Santa Modal
+. Nice Kid text and box should have blue hue not red
+
+-- Skin Selection --
+Seasonals and flex toggles
+> seasonal overrides thiercelieux
+> seasonal overrides flex
+> flex overrides default
+> flex thiercelieux overried thiercelieux
