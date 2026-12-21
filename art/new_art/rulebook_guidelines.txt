@@ -7,4 +7,4 @@ teacher after v16
 librarian after v25
 
 sort advanced order
--> a01, a07 (info villagers), a03, a04, a05 (villager copiers), a02 (copier, flex), a06 (evil being), cannibal, as01b (solo)
+-> a01, a07 (info villagers), a03, a04, a05 (villager copiers), a06 (info evil), necromancer (evil copier), cannibal, as01b (solo), a02 (flex copier)

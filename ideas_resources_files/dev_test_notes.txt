@@ -33,8 +33,14 @@ Group Hunt
 
 Manual Execution does not instantly perma-kill
 
+Are Exiled Travellers ghosts? (Need to know for Angel, Archangel, upcoming Necromancer)
+
+New "Appears Good" icon has been created for (Were)wolf Tamer, if need be, which is currently stated as using the regular Villager icon in the keys_info_chart Excel
+
 -- Player circle UI --
 Clothes are missing from pop-over status effect selection
+
+Pop-over revert labels Lover's suicide as manual, should label it as "Lover's suicide"
 
 -- Script UI --
 Power checkboxes need to be overhauled (Blue, red, position, confusion)
