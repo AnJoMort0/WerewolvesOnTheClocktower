@@ -8,3 +8,6 @@ librarian after v25
 
 sort advanced order
 -> a01, a07 (info villagers), a03, a04, a05 (villager copiers), a06 (info evil), necromancer (evil copier), cannibal, as01b (solo), a02 (flex copier)
+
+sort lame characters order
+-> l01, l05, l06 (boring villagers), l02 (flex villager), l03 (group villagers + flex), l04 (group villagers)
