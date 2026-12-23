@@ -1,92 +1,68 @@
+This is a full revamp of the random assignment system, copy powers and other related changes, note that some of these notes may already be implemented, so they need to be checked on a case by case scenario
+
 -- GM Screen --
 
-Secret mode needs a discreet notification icon
+Secret mode needs a discreet notification icon that is an actual floating icon
 
 -- Room Display --
 
-Room display is connected to room, therefor does not reset alongside the DM screen. This is fine but could be forgotten in many situations.
-
 Room display should have the option to show all roles after the game has ended.
+. Show all roles button should also be on display screen
+. Show all roles should not show dead players as dead
+. Show all roles should show exiled traveller's roles
 
-Stopwatch should not show up on player screen and display screen after game has ended.
+Move current game state (ie. "Day 2) to top left corner
+
+Show log button should be on Display Screen (used to)
+
+Room display is flickering with each GM action
 
 -- Game Log --
-"Character action" for inspection and information should use brand new "Inspect" eye icon
 
-Pointed hand action icon has also been created if need be for the log
-
-"Travller Joined" should use new "Flexible" class hat icon
-
-When Thief chooses to become evil being the action states "Icon + Evil Being" with the subtitle "Evil Witch"
+Washerwoman log incorrectly stated which number was received by the player as information
 
 -- Vilage Chronicles --
-Public events (Execution, deaths at the end of the night) should automatically be published to Village Chronicles
-. Traveller's arrival is already automatically published
 
-Village Chronicles state Paranoid's victim as having "Died overnight" and not "Died during Tribunal"
+When a day victim goes from Red X to perma-death when clicking to start Tribunal, that should automatically publish said information in the chronicles
 
 -- Role Assignment --
 
-Reroll should take preferred roles into consideration
+1 Info Card minimum per game
 
 -- Card Interactions --
-Group Hunt
-. When the hunt poisonned, all werewolves should have damaged but not bloodied clothes
-. When the hunt is poisonned, the target's clothes should not be damaged nor bloodied
 
-Manual Execution does not instantly perma-kill
+(Were)wolf Tamer should always have the status icon of "Appears Good" for GM clarity (doesn't impact gameplay)
 
-Are Exiled Travellers ghosts? (Need to know for Angel, Archangel, upcoming Necromancer)
+"Remove alignment change" button should use Flexible icon not Solo icon
 
-New "Appears Good" icon has been created for (Were)wolf Tamer, if need be, which is currently stated as using the regular Villager icon in the keys_info_chart Excel
+Spider Tamer Poison should be: Only wrong characters that it can perceive and are in game will be perceived, shows as many cards as it would were it not poisoned
 
-Werewolf Seer should be able to use power even when the victim is Immune and or saved
+Dog Wolf and owner should be have their modals being opened at the same time, so each player receives their own independent modal and in the GM screen, both modals appear side by side/top-bottom (depends on screen ratio) but can be minimised independently. For visual clarity, the Dog and owner script lines should share a larger box containing both of them.
 
--- Player circle UI --
-Clothes are missing from pop-over status effect selection
+All Dog-Wolf duplicate status assets are being removed since the App currently checks for action ownership indenpendently of the asset used
 
-Pop-over revert labels Lover's suicide as manual, should label it as "Lover's suicide"
+Santa Claus should not know whether his target is in the good list or the naughty list
+
+Since the success status of the Secret Lover should remain secret, he should continue to be called at night even after having found one of the Lovers
+
+Sisters rulebook entry should not mention the clause about revealing herself to the Werewolves after becoming an Evil Being. This is no longuer expected for the player to do
+
+Mother of Werewolves' curse should be lifted upon her death
+
+Flexible cards cannot be in games under 12 players
+
+Allies of the werewolves and flexibles (not accounting for the Evil Witch) are assigned randomly, with a minimum of 1 from 12 players onwards, and with a maximum of 1/3 of the number of weerwolves in game at the start of game
+
+Unique Werewolves (mXX ID instead of e01) only appear from 12 players onwards
+
+-- Game Modes --
+
+Default, Beginner (predefined list, option for the GM), 8-11 players (list based on assignment requirements, Ie. Excludes flexibles, not manual, automatically changes Rulebook if the case applies - When opening the rulebook out of game, next to beginner button there should also be a 8-11 players button, same with github pages version)
 
 -- Script UI --
-Power checkboxes need to be overhauled (Blue, red, position, confusion)
 
-Poisonned lines don't get crossed out once checked
+All script Modal icons should use the Lucid phone icon
 
-Group Hunt
-. In parantheses despite Werewolves waking up
-. {Werewolves}
+-- Skins --
 
--- Themes --
-Night theme nice idea, colours clash with main theme
-
-Day theme odd colour choice, weird looking sun on display screen, colours clash with main theme
-
-Tribunal theme odd colour choice, weird looking sun on display screen, colours clash with main theme
-
--- Player Screen --
-"Hold to show role" should be above village chronicles for easy access
-. Time can be reduced to 0.5 seconds
-
-Player modal screen top left icon can be removed (useless clutter)
-
-Modal during nighttime should override "Hide role" but go back to "Hide role" screen once it is done
-
-Modal undo seemingly working
-DM-player screen simulation does not disconnect player (this is a good thing)
-
-Script opened modals should have a minimise button on GM screen (used to)
-
-Group Hunt DM screen "Kill Manually" instead of "Confirm" to avoid confusion with "Deny/Accept"
-
-Washerwoman Modal
-. Clean Clothes icon for Washerwoman 0 is missing
-. Should just be Icon + Number not Icon + Number. + text
-
-Santa Modal
-. Nice Kid text and box should have blue hue not red
-
-Reveal Evil Beings modal not working as expected (Ankou and other evil beings not showing)
-
--- Skin Selection --
-
-Thiercelieux Flex cannot be manually selected from the rulebook, only appearing if the player selects Flex while Thiercelieux is their default.
+Remove seasonal skin warning pop-up
