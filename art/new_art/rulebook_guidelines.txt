@@ -1,3 +1,7 @@
+v05 Easter was accidentally named v08 easter. This needs to be fixed such that the Hunter does not become the Bunny Tamer on easter
+
+______
+
 butler - v20 - apothecary
 
 mayor after v14

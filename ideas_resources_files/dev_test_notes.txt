@@ -1,17 +1,14 @@
 -- GM Screen --
 
-GM Screen should be able to be open on multiple devices simoultaneously (could use Recover as GM button)
-
 Secret mode needs a discreet notification icon
 
 -- Room Display --
+
 Room display is connected to room, therefor does not reset alongside the DM screen. This is fine but could be forgotten in many situations.
 
 Room display should have the option to show all roles after the game has ended.
 
 Stopwatch should not show up on player screen and display screen after game has ended.
-
-Room display should be accessible independently
 
 -- Game Log --
 "Character action" for inspection and information should use brand new "Inspect" eye icon
@@ -29,10 +26,8 @@ Public events (Execution, deaths at the end of the night) should automatically b
 Village Chronicles state Paranoid's victim as having "Died overnight" and not "Died during Tribunal"
 
 -- Role Assignment --
-Preferred role seems to make no effect
-. Reroll should take preferred roles into consideration
 
-Advanced characters pushing
+Reroll should take preferred roles into consideration
 
 -- Card Interactions --
 Group Hunt
@@ -93,8 +88,5 @@ Santa Modal
 Reveal Evil Beings modal not working as expected (Ankou and other evil beings not showing)
 
 -- Skin Selection --
-Seasonals and flex toggles
-> seasonal overrides thiercelieux
-> seasonal overrides flex
-> flex overrides default
-> flex thiercelieux overried thiercelieux
+
+Thiercelieux Flex cannot be manually selected from the rulebook, only appearing if the player selects Flex while Thiercelieux is their default.
