@@ -4,6 +4,8 @@ This is a full revamp of the random assignment system, copy powers and other rel
 
 Secret mode needs a discreet notification icon that is an actual floating icon
 
+GM circle should prioritize using horizontal space before stretching vertically
+
 -- Room Display --
 
 Room display should have the option to show all roles after the game has ended.
@@ -31,17 +33,23 @@ When a day victim goes from Red X to perma-death when clicking to start Tribunal
 
 -- Card Interactions --
 
-(Were)wolf Tamer should always have the status icon of "Appears Good" for GM clarity (doesn't impact gameplay)
+(Were)wolf Tamer should always have the status icon of "Appears Good" instead of the illusion icon it is currently using for GM clarity (doesn't impact gameplay)
 
-"Remove alignment change" button should use Flexible icon not Solo icon
+(Were)wolf Tamer should cause Boy to receive incorrect information / should receive immunity from Santa Claus
+	
+Santa Claus should not know whether his target is in the good list or the naughty list
+
+Disguiser Werewolf should appear innocent to the Boy if it has a disguise and that disguise isn't a Werewolf
+
+If the Webbed player is the target of the Werewolves' group hunt, but the Disguiser is in the game and has a disguise, the Spider Tamer should see the disguise (usually, this would be the Webbed player since he is the latest victim) instead of the Werewolf when that night's information is revealed to him
 
 Spider Tamer Poison should be: Only wrong characters that it can perceive and are in game will be perceived, shows as many cards as it would were it not poisoned
+
+"Remove alignment change" button should use Flexible icon not Solo icon
 
 Dog Wolf and owner should be have their modals being opened at the same time, so each player receives their own independent modal and in the GM screen, both modals appear side by side/top-bottom (depends on screen ratio) but can be minimised independently. For visual clarity, the Dog and owner script lines should share a larger box containing both of them.
 
 All Dog-Wolf duplicate status assets are being removed since the App currently checks for action ownership indenpendently of the asset used
-
-Santa Claus should not know whether his target is in the good list or the naughty list
 
 Since the success status of the Secret Lover should remain secret, he should continue to be called at night even after having found one of the Lovers
 
@@ -55,14 +63,28 @@ Allies of the werewolves and flexibles (not accounting for the Evil Witch) are a
 
 Unique Werewolves (mXX ID instead of e01) only appear from 12 players onwards
 
+Modal icons on the script lines should use the following icons in the assets folder: "inspect" general eye icon for information, "assassinate" general crosshair icon for assassinations, "point" general icon for most other purposes, "mime_modal" specific icon for the Mime's role receival modal, othe specific icons when appropriate (Ie. village Elder "vote_accused", Grave Robber "dug_up")
+
+-- Card changes --
+
+Bureaucrat no longuer in the game as a Traveller, will be added back as an Evil Being once art is done
+
+Illusioner unchanged but new ID as it is no longuer recognized as advanced so is changed to evil being (m ID). Change all instances of a06 to the first available m ID including asset names
+
 -- Game Modes --
 
 Default, Beginner (predefined list, option for the GM), 8-11 players (list based on assignment requirements, Ie. Excludes flexibles, not manual, automatically changes Rulebook if the case applies - When opening the rulebook out of game, next to beginner button there should also be a 8-11 players button, same with github pages version)
 
--- Script UI --
+-- UI --
 
 All script Modal icons should use the Lucid phone icon
+
+Drop boxes for role selection should include a search bar
 
 -- Skins --
 
 Remove seasonal skin warning pop-up
+
+-- Rulebook --
+
+Rulebook outside of games should include language buttons
