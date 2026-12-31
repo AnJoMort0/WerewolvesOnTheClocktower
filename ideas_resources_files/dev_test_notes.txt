@@ -1,74 +1,32 @@
-This is a full revamp of the random assignment system, copy powers and other changes, note that some of these notes may already be implemented, so they need to be checked on a case by case scenario.
+-- Game Log --
 
-There are 2 Excel files attached. complete_character_list has all the published and planned characters, and lists whether each character should be in the Beginner Mode, 8-11 Player's Mode, Complexity (all characters with 4 and less should be in the Beginner Characters List) as well as Assignement requirement for specific characters, beyong player amount. and keys_info_chart lists what characters are counted as "information characters" and which "information characters" count for the force information characters random role assignement, which characters can be webbed by the Spider Tamer, how the power is affected by the Illusionist and how their power interact with the Washerwoman in specific cases, (Librarian and Apothecary interactions are for future implementations). In that same Excel there is also how many limited uses each character has, if the character shows to the Lamplighter and if it counts towards his assignement. In that same excel it shows all the causes of Death and which causes count towards the Little Girl's assignement. In that same Excel there is also how each copying character interacts with each character in specific scenarios (Which characters the Drunkard can replace, which characters the Mime can copy and how they should interact in certain scenarios, how Dog and Actor and Grave Robber inherit the owner's/idol's/victim's powers in specific cases). The Fish Tamer, Necromancer and Cannibal are for future implémentations
+Exiled traveller should be on the game log much like executions
 
 -- GM Screen --
 
-Secret mode needs a discreet notification icon that is an actual floating icon
+Secret mode still needs a discreet notification icon that is an actual floating icon, not just the secret mode button receiving a blue glow
 
-GM circle should prioritize using horizontal space before stretching vertically
-
-Execute should be in it's own popover line, not under kill
-
-Modal icons on the script lines should use the following icons in the assets folder: "inspect" general eye icon for information, "assassinate" general crosshair icon for assassinations, "point" general icon for most other purposes, "mime_modal" specific icon for the Mime's role receival modal, othe specific icons when appropriate (Ie. village Elder "vote_accused", Grave Robber "dug_up")
+Secret mode displays dog's owner in the player circle even though it shouldn't
 
 -- Room Display --
 
-Room display should have the option to show all roles after the game has ended.
-. Show all roles button should also be on display screen
-. Show all roles should not show dead players as dead
-. Show all roles should show exiled traveller's roles
+Timer should be in the middle of the player circle, replacing the number of players when the timer is displayed
 
-Move current game state (ie. "Day 2) to top left corner
-
-Show log button should be on Display Screen (used to)
-
-Room display is flickering with each GM action
-
--- Game Log --
-
-Washerwoman log incorrectly stated which number was received by the player as information
-
--- Vilage Chronicles --
-
-When a day victim goes from Red X to perma-death when clicking to start Tribunal, that should automatically publish said information in the chronicles
-
--- Role Assignment --
-
-1 Info Card minimum per game
-
-Flexible cards cannot be in games under 12 players
-
-Allies of the werewolves and flexibles (not accounting for the Evil Witch) are assigned randomly, with a minimum of 1 from 12 players onwards, and with a maximum of 1/3 of the number of weerwolves in game at the start of game
-
-Unique Werewolves (mXX ID instead of e01) only appear from 12 players onwards
+Player cirlce in all screen can be more compact. There is still eniugh space without overlay.
 
 -- Card Interactions --
 
-Spider Tamer Poison should be: Only wrong characters that it can perceive (see  and are in game will be perceived, shows as many cards as it would were it not poisoned
+Spider Tamer should see Gypsy if the webbed player is amongst the three players selected, yet she does not receive the caught status effect and is not seen
+Same goes for Private Investigator and Fox Tamer
+Same goes for Washerwoman when she selects the webbed player
+Fortune Teller was mistakenly added to Spider Tamer list of possible cards which can be caught
 
-Dog Wolf and owner should be have their modals being opened at the same time, so each player receives their own independent modal and in the GM screen, both modals appear side by side/top-bottom (depends on screen ratio) but can be minimised independently. For visual clarity, the Dog and owner script lines should share a larger box containing both of them.
-
--- Card changes --
-
-Bureaucrat no longuer in the game as a Traveller, will be added back as an Evil Being once art is done
-
-Illusioner unchanged but new ID as it is no longuer recognized as advanced so is changed to evil being (m ID). Change all instances of a06 to the first available m ID including asset names
-
--- Game Modes --
-
-Default, Beginner (predefined list, option for the GM), 8-11 players (list based on assignment requirements, Ie. Excludes flexibles, not manual, automatically changes Rulebook if the case applies - When opening the rulebook out of game, next to beginner button there should also be a 8-11 players button, same with github pages version)
+Dog Wolf and owner should be have their modals being opened at the same time, so each player receives their own independent modal and in the GM screen, both modals appear side by side/top-bottom (depends on screen ratio) but can be minimised independently. For visual clarity, the Dog and owner script lines should share a larger box containing both of them. Dog Wolf needs a modal for this to work!
 
 -- UI --
 
-All script Modal icons should use the Lucid phone icon
-
-Drop boxes for role selection should include a search bar
-
--- Skins --
-
-Remove seasonal skin warning pop-up
+When clicking on the role assignment drop box, it attempts to open it and the status effect pop over simultaneously. To fix this, status effect pop over should only appear when clicking on three little dots or on the player circle
 
 -- Rulebook --
 
-Rulebook outside of games should include language buttons
+While staying compatible with individual links sent through github pages, turn the 8-11 and beginner mode rulebook modes into toggles, so that they can both be selected simultaneously. This is set automatically during 8-11 beginner mode games.
