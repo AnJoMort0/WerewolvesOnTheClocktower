@@ -1,10 +1,16 @@
-This is a full revamp of the random assignment system, copy powers and other related changes, note that some of these notes may already be implemented, so they need to be checked on a case by case scenario
+This is a full revamp of the random assignment system, copy powers and other changes, note that some of these notes may already be implemented, so they need to be checked on a case by case scenario.
+
+There are 2 Excel files attached. complete_character_list has all the published and planned characters, and lists whether each character should be in the Beginner Mode, 8-11 Player's Mode, Complexity (all characters with 4 and less should be in the Beginner Characters List) as well as Assignement requirement for specific characters, beyong player amount. and keys_info_chart lists what characters are counted as "information characters" and which "information characters" count for the force information characters random role assignement, which characters can be webbed by the Spider Tamer, how the power is affected by the Illusionist and how their power interact with the Washerwoman in specific cases, (Librarian and Apothecary interactions are for future implementations). In that same Excel there is also how many limited uses each character has, if the character shows to the Lamplighter and if it counts towards his assignement. In that same excel it shows all the causes of Death and which causes count towards the Little Girl's assignement. In that same Excel there is also how each copying character interacts with each character in specific scenarios (Which characters the Drunkard can replace, which characters the Mime can copy and how they should interact in certain scenarios, how Dog and Actor and Grave Robber inherit the owner's/idol's/victim's powers in specific cases). The Fish Tamer, Necromancer and Cannibal are for future implémentations
 
 -- GM Screen --
 
 Secret mode needs a discreet notification icon that is an actual floating icon
 
 GM circle should prioritize using horizontal space before stretching vertically
+
+Execute should be in it's own popover line, not under kill
+
+Modal icons on the script lines should use the following icons in the assets folder: "inspect" general eye icon for information, "assassinate" general crosshair icon for assassinations, "point" general icon for most other purposes, "mime_modal" specific icon for the Mime's role receival modal, othe specific icons when appropriate (Ie. village Elder "vote_accused", Grave Robber "dug_up")
 
 -- Room Display --
 
@@ -31,39 +37,17 @@ When a day victim goes from Red X to perma-death when clicking to start Tribunal
 
 1 Info Card minimum per game
 
--- Card Interactions --
-
-(Were)wolf Tamer should always have the status icon of "Appears Good" instead of the illusion icon it is currently using for GM clarity (doesn't impact gameplay)
-
-(Were)wolf Tamer should cause Boy to receive incorrect information / should receive immunity from Santa Claus
-	
-Santa Claus should not know whether his target is in the good list or the naughty list
-
-Disguiser Werewolf should appear innocent to the Boy if it has a disguise and that disguise isn't a Werewolf
-
-If the Webbed player is the target of the Werewolves' group hunt, but the Disguiser is in the game and has a disguise, the Spider Tamer should see the disguise (usually, this would be the Webbed player since he is the latest victim) instead of the Werewolf when that night's information is revealed to him
-
-Spider Tamer Poison should be: Only wrong characters that it can perceive and are in game will be perceived, shows as many cards as it would were it not poisoned
-
-"Remove alignment change" button should use Flexible icon not Solo icon
-
-Dog Wolf and owner should be have their modals being opened at the same time, so each player receives their own independent modal and in the GM screen, both modals appear side by side/top-bottom (depends on screen ratio) but can be minimised independently. For visual clarity, the Dog and owner script lines should share a larger box containing both of them.
-
-All Dog-Wolf duplicate status assets are being removed since the App currently checks for action ownership indenpendently of the asset used
-
-Since the success status of the Secret Lover should remain secret, he should continue to be called at night even after having found one of the Lovers
-
-Sisters rulebook entry should not mention the clause about revealing herself to the Werewolves after becoming an Evil Being. This is no longuer expected for the player to do
-
-Mother of Werewolves' curse should be lifted upon her death
-
 Flexible cards cannot be in games under 12 players
 
 Allies of the werewolves and flexibles (not accounting for the Evil Witch) are assigned randomly, with a minimum of 1 from 12 players onwards, and with a maximum of 1/3 of the number of weerwolves in game at the start of game
 
 Unique Werewolves (mXX ID instead of e01) only appear from 12 players onwards
 
-Modal icons on the script lines should use the following icons in the assets folder: "inspect" general eye icon for information, "assassinate" general crosshair icon for assassinations, "point" general icon for most other purposes, "mime_modal" specific icon for the Mime's role receival modal, othe specific icons when appropriate (Ie. village Elder "vote_accused", Grave Robber "dug_up")
+-- Card Interactions --
+
+Spider Tamer Poison should be: Only wrong characters that it can perceive (see  and are in game will be perceived, shows as many cards as it would were it not poisoned
+
+Dog Wolf and owner should be have their modals being opened at the same time, so each player receives their own independent modal and in the GM screen, both modals appear side by side/top-bottom (depends on screen ratio) but can be minimised independently. For visual clarity, the Dog and owner script lines should share a larger box containing both of them.
 
 -- Card changes --
 
